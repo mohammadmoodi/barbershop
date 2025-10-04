@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>BarberPro — Login</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="container auth">
+    <header class="brand">
+      <div class="logo">✂</div>
+      <div class="title">BarberPro</div>
+    </header>
+    <h1 class="welcome">Welcome Back</h1>
+    <p class="subtitle">Log in or register to continue</p>
+
+    <form id="login-form" class="card">
+      <label>
+        <span>Phone number or email</span>
+        <input id="login-identifier" type="text" placeholder="Phone number or email" required />
+      </label>
+      <label>
+        <span>Password</span>
+        <input id="login-password" type="password" placeholder="Password" required />
+      </label>
+      <button class="btn primary" type="submit">Log In</button>
+    </form>
+
+    <div class="divider">or</div>
+
+    <form id="register-form" class="card">
+      <label>
+        <span>Full name</span>
+        <input id="reg-name" type="text" placeholder="John Doe" />
+      </label>
+      <label>
+        <span>Email</span>
+        <input id="reg-email" type="email" placeholder="john@example.com" />
+      </label>
+      <label>
+        <span>Phone</span>
+        <input id="reg-phone" type="tel" placeholder="+1 555 123 4567" />
+      </label>
+      <label>
+        <span>Password</span>
+        <input id="reg-password" type="password" placeholder="Create a password" />
+      </label>
+      <button class="btn" type="submit">Create New Account</button>
+    </form>
+
+    <p class="muted small" style="text-align:center;margin-top:12px">Reset Password</p>
+  </div>
+
+  <script src="/utils.js"></script>
+  <script src="/auth.js"></script>
+</body>
+</html>

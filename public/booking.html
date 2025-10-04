@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>BarberPro — Appointment Booking</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <nav class="topbar">
+    <div class="brand-inline"><span class="logo">✂</span> <span class="title">BarberPro</span></div>
+    <div class="nav-title">Appointment Booking</div>
+    <button id="logout" class="link">Logout</button>
+  </nav>
+
+  <div class="container">
+    <section class="card">
+      <h2>Choose Service</h2>
+      <div class="chip-group" id="service-group">
+        <button data-service="Haircut" class="chip">Haircut</button>
+        <button data-service="Shave" class="chip">Shave</button>
+        <button data-service="Beard Trim" class="chip">Beard Trim</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Select Date & Time</h2>
+      <div class="grid">
+        <input id="date" type="date" />
+        <select id="time"></select>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Available Barbers</h2>
+      <div id="barbers" class="list"></div>
+    </section>
+
+    <button id="confirm" class="btn primary full">Confirm Appointment</button>
+  </div>
+
+  <script src="/utils.js"></script>
+  <script src="/booking.js"></script>
+</body>
+</html>
