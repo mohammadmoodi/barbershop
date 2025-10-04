@@ -1,0 +1,273 @@
+.booking-container {
+  min-height: 100vh;
+  background-color: #fafafa;
+}
+
+.booking-header {
+  background: white;
+  padding: 24px 20px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+  margin-bottom: 0;
+}
+
+.booking-header .logo {
+  margin-bottom: 8px;
+}
+
+.page-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 24px;
+  font-weight: 700;
+  text-align: center;
+  color: var(--text-primary);
+}
+
+.booking-content {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 32px 20px;
+}
+
+.message {
+  padding: 12px 16px;
+  border-radius: 8px;
+  margin-bottom: 24px;
+  font-size: 15px;
+  text-align: center;
+}
+
+.message.success {
+  background-color: #e8f5e9;
+  color: var(--success-color);
+  border-left: 4px solid var(--success-color);
+}
+
+.message.error {
+  background-color: #ffebee;
+  color: var(--error-color);
+  border-left: 4px solid var(--error-color);
+}
+
+.booking-section {
+  background: white;
+  padding: 24px;
+  border-radius: 12px;
+  margin-bottom: 24px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.section-title {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 16px;
+  color: var(--text-primary);
+}
+
+/* Service Buttons */
+.service-buttons {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.service-button {
+  padding: 12px 24px;
+  background-color: white;
+  border: 2px solid var(--primary-color);
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-family: 'Inter', sans-serif;
+}
+
+.service-button:hover {
+  background-color: #f5f5f5;
+}
+
+.service-button.active {
+  background-color: var(--primary-color);
+  color: white;
+}
+
+/* Date Input */
+.date-input {
+  width: 100%;
+  padding: 14px 16px;
+  font-size: 15px;
+  border: 2px solid var(--border-color);
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 0.2s;
+  font-family: 'Inter', sans-serif;
+  margin-bottom: 16px;
+}
+
+.date-input:focus {
+  border-color: var(--text-primary);
+}
+
+/* Time Slots */
+.time-slots {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(80px, 1fr));
+  gap: 8px;
+}
+
+.time-slot {
+  padding: 10px 16px;
+  background-color: white;
+  border: 2px solid var(--border-color);
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-family: 'Inter', sans-serif;
+}
+
+.time-slot:hover {
+  border-color: var(--text-primary);
+  background-color: #f9f9f9;
+}
+
+.time-slot.active {
+  background-color: var(--primary-color);
+  color: white;
+  border-color: var(--primary-color);
+}
+
+/* Barbers List */
+.barbers-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.barber-card {
+  display: flex;
+  align-items: center;
+  padding: 16px;
+  background-color: #f0f0f0;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.2s;
+  border: 2px solid transparent;
+}
+
+.barber-card:hover {
+  background-color: #e8e8e8;
+  transform: translateX(4px);
+}
+
+.barber-card.selected {
+  background-color: #e0e0e0;
+  border-color: var(--primary-color);
+}
+
+.barber-image {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-right: 16px;
+  border: 2px solid white;
+}
+
+.barber-info {
+  flex: 1;
+}
+
+.barber-name {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 4px;
+  color: var(--text-primary);
+}
+
+.barber-rating {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+.star {
+  font-size: 16px;
+}
+
+.rating-value {
+  font-weight: 500;
+}
+
+/* Confirm Button */
+.confirm-button {
+  width: 100%;
+  padding: 16px 24px;
+  background-color: var(--primary-color);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-family: 'Inter', sans-serif;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.confirm-button:hover:not(:disabled) {
+  background-color: #333;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.confirm-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .booking-content {
+    padding: 24px 16px;
+  }
+
+  .booking-section {
+    padding: 20px;
+  }
+
+  .service-buttons {
+    gap: 8px;
+  }
+
+  .service-button {
+    padding: 10px 20px;
+    font-size: 14px;
+  }
+
+  .time-slots {
+    grid-template-columns: repeat(auto-fill, minmax(70px, 1fr));
+  }
+}
+
+@media (max-width: 480px) {
+  .page-title {
+    font-size: 20px;
+  }
+
+  .barber-image {
+    width: 50px;
+    height: 50px;
+  }
+
+  .barber-name {
+    font-size: 15px;
+  }
+
+  .time-slots {
+    grid-template-columns: repeat(auto-fill, minmax(60px, 1fr));
+  }
+}
